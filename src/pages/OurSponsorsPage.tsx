@@ -9,7 +9,7 @@ export default function OurSponsorsPage() {
       <div className="max-w-6xl mx-auto px-6 lg:px-8 space-y-24">
         <div className="text-center space-y-4">
           <motion.p initial={{opacity: 0, y: 12}} animate={{opacity: 1, y: 0}} transition={{delay: 0.05}} className="text-xs font-semibold tracking-widest uppercase" style={{color: "#5b21b6"}}>
-            2025 – 2026 Partners
+            2026 – 2027 Partners
           </motion.p>
           <motion.h1 initial={{opacity: 0, y: 16}} animate={{opacity: 1, y: 0}} transition={{delay: 0.1}}
             className="text-5xl lg:text-6xl font-bold tracking-tight"
@@ -77,7 +77,7 @@ export default function OurSponsorsPage() {
                 Thinking of Sponsoring WISE UofT?
               </h2>
               <p className="leading-relaxed max-w-lg" style={{color: "rgba(255,255,255,0.72)"}}>
-                If you would like to sponsor WISE UofT for the <strong className="text-white">2025–2026 school year</strong>, or want more information about the sponsorship process, please send an email to <strong className="text-white">president@wise.skule.ca</strong> for our sponsorship package.
+                If you would like to sponsor WISE UofT for the <strong className="text-white">2026–2027 school year</strong>, or want more information about the sponsorship process, please send an email to <strong className="text-white">president@wise.skule.ca</strong> for our sponsorship package.
               </p>
               <p className="font-semibold text-white">We look forward to working with you!</p>
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
