@@ -10,7 +10,7 @@ import {
   autodeskEventPhoto,
   mentorshipPhoto,
   networkingPhoto,
-  conf0,
+  conf1,
   growWWisePhoto,
 } from "@/data/assets";
 import Marquee from "@/components/ui/Marquee";
@@ -194,12 +194,12 @@ export default function HomePage() {
       {/* conference */}
       <section id="conference" className="py-20 lg:py-28">
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
-          <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="relative rounded-2xl overflow-hidden" style={{ minHeight: 400 }}>
-            <img src={conf0} alt="WISE Annual Conference" loading="lazy" className="absolute inset-0 w-full h-full object-cover object-center" />
+          <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} onClick={() => navigate("/conference")} className="relative rounded-2xl overflow-hidden cursor-pointer" style={{ minHeight: 400 }}>
+            <img src={conf1} alt="WISE Annual Conference" loading="lazy" className="absolute inset-0 w-full h-full object-cover object-center" />
             <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(14,2,50,0.92) 0%, rgba(40,15,100,0.78) 50%, rgba(14,2,50,0.65) 100%)" }} />
             <div className="relative z-10 grid lg:grid-cols-2 gap-10 items-center p-10 lg:p-16">
               <div className="space-y-5">
-                <span className="inline-block text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-full" style={{ background: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.15)", color: "rgba(255,255,255,0.65)" }}>Flagship Event · 2025</span>
+                <span className="inline-block text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-full" style={{ background: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.15)", color: "rgba(255,255,255,0.65)" }}>Flagship Event</span>
                 <h2 className="text-4xl lg:text-5xl font-bold text-white leading-tight tracking-tight" style={{ fontFamily: "'Bricolage Grotesque', sans-serif" }}>WISE Annual Conference</h2>
                 <p className="leading-relaxed max-w-sm" style={{ color: "rgba(255,255,255,0.65)" }}>Our signature event bringing students, industry leaders, and researchers together to celebrate women in STEM.</p>
               </div>
@@ -210,7 +210,7 @@ export default function HomePage() {
                     <p className="text-white font-semibold">{value}</p>
                   </div>
                 ))}
-                <motion.a href="https://www.zeffy.com/en-CA/ticketing/wise-national-conference--2027" target="_blank" rel="noopener noreferrer" whileHover={{ scale: 1.04, y: -1 }} whileTap={{ scale: 0.97 }} className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg text-sm font-semibold group" style={{ background: "white", color: "#5b21b6" }}>
+                <motion.a href="https://www.zeffy.com/en-CA/ticketing/wise-national-conference--2027" target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()} whileHover={{ scale: 1.04, y: -1 }} whileTap={{ scale: 0.97 }} className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg text-sm font-semibold group" style={{ background: "white", color: "#5b21b6" }}>
                   Register Now
                   <ArrowRight size={15} className="group-hover:translate-x-0.5 transition-transform" />
                 </motion.a>

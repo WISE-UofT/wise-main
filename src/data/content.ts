@@ -141,7 +141,7 @@ export const TEAM_STRUCTURE: TeamSection[] = [
           {role: "VP PD", name: "Cindy Stover", quote: "A Life Goal: opening up a cute cafe", photo:"cindy_stover.jpg", linkedin:"https://www.linkedin.com/in/cindy-stover-304370286/", program: "3rd year, Psychology Major, Physiology & Chemistry Minor"}],
     members: [
       
-      {role: "Operations Director", name: "Clare Son", quote: "At the Top of My Bucket List: go to a Bruno Mars concert", photo:"clare_son.jpg", program: "2nd year, Immunology & Neuroscience Majors, Physiology Minor"},
+      {role: "Operations Director", name: "Clare Son", quote: "At the Top of My Bucket List: go to a Bruno Mars concert", photo:"clare_son.jpg", linkedin:"http://www.linkedin.com/in/clare-son-111986360", program: "2nd year, Immunology & Neuroscience Majors, Physiology Minor"},
       {role: "Operations Director", name: "Nuzaira Habib", quote: "My Dream Job as a Kid: A doctor by day and a dancer by night", photo:"nuzaira_habib.jpg", linkedin:"http://www.linkedin.com/in/nuzairahabib", program: "4th Year, Engineering Science majoring in Robotics"},
       {role: "Operations Director", name: "Saanvi Tyagi", quote: "At the Top of My Bucket List: seeing the Northern Lights!!", photo:"saanvi_tyagi.jpg", linkedin:"http://www.linkedin.com/in/saanvityagi", program: "2nd year, Computer Science Specialist, Statistics Minor"},
       {role: "Operations Director", name: "Kaylin Slewka", quote: "My Dream Job as a Kid: Veterinarian", photo:"kaylin_slewka.jpg", linkedin:"http://linkedin.com/in/kaylin-slewka222", program: "3rd year, Astronomy & Physics Specialist"},
