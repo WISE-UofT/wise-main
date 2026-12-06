@@ -194,7 +194,7 @@ export default function HomePage() {
       {/* conference */}
       <section id="conference" className="py-20 lg:py-28">
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
-          <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} onClick={() => navigate("/conference")} className="relative rounded-2xl overflow-hidden cursor-pointer" style={{ minHeight: 400 }}>
+          <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} whileHover={{ y: -6, scale: 1.01 }} transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }} onClick={() => navigate("/conference")} className="relative rounded-2xl overflow-hidden cursor-pointer" style={{ minHeight: 400, border: "0.5px solid rgba(196,181,253,0.55)" }}>
             <img src={conf1} alt="WISE Annual Conference" loading="lazy" className="absolute inset-0 w-full h-full object-cover object-center" />
             <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(14,2,50,0.92) 0%, rgba(40,15,100,0.78) 50%, rgba(14,2,50,0.65) 100%)" }} />
             <div className="relative z-10 grid lg:grid-cols-2 gap-10 items-center p-10 lg:p-16">
